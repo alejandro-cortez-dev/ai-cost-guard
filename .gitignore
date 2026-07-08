@@ -1,0 +1,64 @@
+# ============================================
+# AI Cost Guard — Git Ignore Rules
+# ============================================
+
+# ── Environment & Secrets ────────────────────
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# ── Python ───────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+.venv/
+env/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# ── Node.js ──────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ── Build outputs ────────────────────────────
+frontend/dist/
+backend/dist/
+*.tsbuildinfo
+
+# ── IDE & Editors ────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Testing & Coverage ──────────────────────
+htmlcov/
+.coverage
+.coverage.*
+.pytest_cache/
+coverage/
+
+# ── Docker (future) ─────────────────────────
+*.log
+docker-compose.override.yml
+
+# ── OS ───────────────────────────────────────
+*.tmp
+*.bak
+*.orig
